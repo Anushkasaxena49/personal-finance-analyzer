@@ -10,6 +10,8 @@ A Python project that analyzes personal income and expenses using Pandas and Mat
 - Category-wise expense analysis
 - Highest spending category detection
 - Expense visualization using bar charts
+ - Add and manage expenses
+- Simple and easy-to-use interface
 
 ## Technologies Used
 - Python
@@ -17,7 +19,21 @@ A Python project that analyzes personal income and expenses using Pandas and Mat
 - Matplotlib
 
 ## How to Run
+1. Clone the repository
+2. Install required libraries:
+   pip install pandas matplotlib
+3. Run the Python file:
+   python main.py
 
-pip install pandas matplotlib
+## Project Structure
+- main.py
+- expenses.txt
+- README.md
 
-python main.py
+## Future Improvements
+- Monthly expense reports
+- Category-wise analysis
+- Interactive dashboard
+
+## Author
+Anushka Saxena
